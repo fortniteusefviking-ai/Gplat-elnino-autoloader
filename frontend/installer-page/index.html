@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ElNino eymenhuda's Fork - Installer v[[VERSION_PLACEHOLDER]] (built [[BUILD_TIME_PLACEHOLDER]])</title>
+  <title>Gplat Autoloader - Installer v[[VERSION_PLACEHOLDER]] (built [[BUILD_TIME_PLACEHOLDER]])</title>
   <style>
     :root {
       color-scheme: dark;
@@ -436,6 +436,68 @@
       #logContainer { padding: 1.7rem 1.6rem; }
       .console-footer { padding: 0 1.6rem; }
     }
+
+    /* ===== Gplat theme override (colors/branding only; layout rules above
+       are untouched) ===== */
+    :root {
+      --background: #0c0900;
+      --panel: #0c0900;
+      --line: #3a2f10;
+      --text: #ffe6c2;
+      --muted: #c9a15c;
+    }
+    html, body, .console, .console-header, #progress, #percent, #logContainer,
+    .console-footer, #cacheCorruptOverlay .card, #cacheCorruptOverlay .btn.secondary {
+      background: var(--background) !important;
+    }
+    body::before { background: linear-gradient(90deg, #e8720a, #ffd37a) !important; }
+    .project-logo { filter: drop-shadow(0 0 6px rgba(255, 184, 28, 0.5)) !important; }
+    h1, #cacheCorruptOverlay h2 { color: #ffd24d !important; }
+    .console-icon { background: #ffd24d !important; color: #1a0e00 !important; }
+    .status-dot { background: #ffd24d !important; }
+    .creators strong, .credits strong, .community-thanks strong { color: #ffd24d !important; }
+    #detail, #logContainer, .log-message { color: var(--text) !important; }
+    .console, .console-header, #progress, #logContainer,
+    #cacheCorruptOverlay .card, #cacheCorruptOverlay .btn { border-color: var(--line) !important; }
+    #progressBar, #progress.success #progressBar { background: linear-gradient(90deg, #e8720a, #ffd24d) !important; }
+    #percent { border-color: #ffb81c !important; color: #1a0e00 !important; background: #ffd24d !important; }
+    #cacheCorruptOverlay .btn.primary { background: linear-gradient(90deg, #e8720a, #ffd24d) !important; color: #1a0e00 !important; border-color: #ffd24d !important; }
+    #cacheCorruptOverlay .btn.secondary { color: var(--text) !important; border-color: var(--line) !important; }
+    .gplat-title {
+      font-family: "Brush Script MT", "Segoe Script", cursive;
+      font-style: italic;
+      font-weight: 700;
+      color: #ffd24d !important;
+      text-shadow: 0 0 10px rgba(255, 184, 28, 0.5);
+      letter-spacing: 0;
+    }
+    .gplat-sub { font-family: Tahoma, Arial, sans-serif; font-size: 1.1rem; font-weight: 700; color: #ffb81c; margin-top: 0.2rem; }
+    .gplat-footer-box {
+      display: inline-block;
+      max-width: 44rem;
+      margin: 0.3rem 0;
+      padding: 0.5rem 1.2rem;
+      background: #140d05;
+      border: 1px solid var(--line);
+      border-radius: 0.4rem;
+      font-family: Tahoma, Arial, sans-serif;
+    }
+    .gplat-address { font-size: 1.15rem; font-weight: 700; color: #ffd24d; }
+    .gplat-instagram { font-size: 1rem; font-weight: 700; color: #ffb81c; }
+    .gplat-warn {
+      display: block;
+      max-width: 44rem;
+      margin: 0.3rem auto;
+      padding: 0.5rem 1.2rem;
+      background: #1a1203;
+      border: 1px solid #ffb81c;
+      border-radius: 0.4rem;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ff9d1f;
+      text-align: center;
+    }
   </style>
 </head>
 
@@ -443,26 +505,19 @@
   <main class="page">
     <header class="intro">
       <div class="brand-row">
-        <img class="project-logo" src="/logo.png" alt="ElNino" />
+        <img class="project-logo" src="/logo.png" alt="Gplat Game Center" />
         <div class="brand-copy">
-          <h1>ElNino <span class="fork-title">eymenhuda's Fork</span> <span class="installer-tag">Installer</span></h1>
-          <p class="creators">by <strong>BreadJS</strong>, <strong>Ascend</strong> &amp; <strong>GK1899</strong></p>
-          <p class="installer-meta">v[[VERSION_PLACEHOLDER]] &mdash; built [[BUILD_TIME_PLACEHOLDER]]</p>
+          <h1 class="gplat-title">Gplat Game Center</h1>
+          <p class="gplat-sub">گیم سنتر جی پلات</p>
+          <p class="installer-meta">Installer &mdash; v[[VERSION_PLACEHOLDER]] &mdash; built [[BUILD_TIME_PLACEHOLDER]]</p>
         </div>
       </div>
       <div class="credits-area">
-        <div class="credits" aria-label="Credits">
-          <p><strong>eymenhuda's Fork</strong> &mdash; Speed &amp; UI tweaks</p>
-          <p><strong>SSN (Jaden Miller)</strong> &mdash; Gave us userland R/W</p>
-          <p><strong>TFujiwara</strong> &mdash; Gave NaN subscription for GLM 5.3</p>
-          <p><strong>discodrew</strong> &mdash; For using Claude subscription</p>
-        </div>
-        <aside class="community-thanks" aria-label="Community thanks">
-          <strong>UnknownLabs community</strong>
-          <span>Thanks for the ride and the fun calls.</span>
-        </aside>
+        <div class="gplat-footer-box"><div class="gplat-address">گیم سنتر جی‌پلات — پاکدشت، بلوار آموزش و پرورش، پلاک ۲۵۵ — ۰۹۱۰۸۶۸۳۵۵۹</div></div>
+        <div class="gplat-footer-box"><div class="gplat-instagram">📷 @Gplat_GC</div></div>
       </div>
     </header>
+    <p class="gplat-warn">⚠ هشدار: کپی‌خور کردن کنسول ممکن است به کنسول آسیب برساند و مسئولیت آن بر عهده کاربر است.</p>
 
     <section class="console" aria-label="Installer output">
       <div class="console-header">
@@ -614,7 +669,7 @@
         status.className = 'success';
         progress.className = 'success';
         detail.className = 'success';
-        detail.textContent = 'Reboot, then open ElNino eymenhuda\'s Fork from the homescreen. You can close this page.';
+        detail.textContent = 'Reboot, then open Gplat Autoloader from the homescreen. You can close this page.';
       })
       .catch(function (error) { fail(error.message); });
   }
